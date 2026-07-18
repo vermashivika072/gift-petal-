@@ -1,0 +1,70 @@
+[
+  {
+    "id": "p1",
+    "name": "Midnight Rose Bouquet",
+    "price": 1200,
+    "category": "Flowers",
+    "tags": ["romantic", "anniversary", "valentine", "partner", "luxury"],
+    "description": "Deep red roses for your special someone."
+  },
+  {
+    "id": "p2",
+    "name": "Zen Desktop Succulent",
+    "price": 450,
+    "category": "Plants",
+    "tags": ["colleague", "friend", "just because", "minimalist", "budget"],
+    "description": "A low-maintenance plant for a workspace."
+  },
+  {
+    "id": "p3",
+    "name": "Golden Photo Frame",
+    "price": 899,
+    "category": "Decor",
+    "tags": ["parent", "anniversary", "birthday", "memories", "classic"],
+    "description": "Hand-carved frame for family photos."
+  },
+  {
+    "id": "p4",
+    "name": "Artisan Chocolate Box",
+    "price": 1800,
+    "category": "Food",
+    "tags": ["premium", "valentine", "partner", "friend", "celebration"],
+    "description": "Luxury chocolates made with organic cocoa."
+  },
+
+  {
+    "name": "Lavender Zen Relaxation Kit",
+    "description": "A curated wellness set including an aromatherapy diffuser, essential oils, and a weighted silk eye mask. Perfect for creating moments of calm.",
+    "price": 2499,
+    "category": "Wellness",
+    "imageUrl": "https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&q=80&w=400"
+  },
+  {
+    "name": "Amethyst Desktop Crystal",
+    "description": "Hand-selected raw amethyst cluster on a wooden stand. High-energy decor for a professional and aesthetic workspace.",
+    "price": 1200,
+    "category": "Home Decor",
+    "imageUrl": "https://images.unsplash.com/photo-1567156103132-7a4697368f5a?auto=format&fit=crop&q=80&w=400"
+  },
+  {
+    "name": "Eco-Friendly Bamboo Tech Set",
+    "description": "Sustainable gifting reimagined. Includes a bamboo wireless charging pad and matching Bluetooth speaker with high-fidelity audio.",
+    "price": 3500,
+    "category": "Technology",
+    "imageUrl": "https://images.unsplash.com/photo-1610940882244-5966236ca91c?auto=format&fit=crop&q=80&w=400"
+  },
+  {
+    "name": "Artisan Ceramic Coffee Mug",
+    "description": "Bold, joyful aesthetic featuring hand-painted graphic patterns. Microwave and dishwasher safe, bringing delight to every sip.",
+    "price": 650,
+    "category": "Kitchenware",
+    "imageUrl": "https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?auto=format&fit=crop&q=80&w=400"
+  },
+  {
+    "name": "Midnight Purple Leather Journal",
+    "description": "Professional-grade vegan leather diary with gold-rimmed pages. Includes a matching premium metal pen for your best ideas.",
+    "price": 899,
+    "category": "Stationery",
+    "imageUrl": "https://images.unsplash.com/photo-1531346878377-a5be20888e57?auto=format&fit=crop&q=80&w=400"
+  }
+]

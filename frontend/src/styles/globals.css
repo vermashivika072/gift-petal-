@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background-cream: #FAF9F6;
+  --deep-coffee: #2D241E;
+  --accent-gold: #A68B6A;
+  --soft-gold: #8C7355;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  background-color: var(--background-cream);
+  color: var(--deep-coffee);
+  font-family: var(--font-poppins), var(--font-inter), system-ui, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* --- PREMIUM UI ENHANCEMENTS --- */
+
+@layer utilities {
+  .glass-premium {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+  }
+
+  .shadow-premium {
+    box-shadow: 0 40px 100px -20px rgba(45, 36, 30, 0.08);
+  }
+
+  .shadow-ar-glow {
+    box-shadow: 0 0 20px rgba(166, 137, 102, 0.4), 0 0 40px rgba(166, 137, 102, 0.1);
+  }
+}
+
+/* --- ANIMATIONS --- */
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+.animate-float {
+  animation: float 4s ease-in-out infinite;
+}
+
+::selection {
+  background-color: #8C7355;
+  color: #ffffff;
+}
