@@ -156,8 +156,8 @@ This project is licensed under the **MIT License**.
 
 ## 👩‍💻 Developed By
 
-**Shivika Verma**
-**Saumya Agrawal**
+**Shivika Verma**,
+**Saumya Agrawal**,
 **Sagar Phulre**
 ---
 
