@@ -157,7 +157,8 @@ This project is licensed under the **MIT License**.
 ## 👩‍💻 Developed By
 
 **Shivika Verma**
-
+**Saumya Agrawal**
+**Sagar Phulre**
 ---
 
 ⭐ **If you found this project useful, please consider giving it a Star!**
